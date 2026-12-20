@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inventory | Prime Motors Car Showroom</title>
+<meta name="description" content="Browse all cars available at Prime Motors. Filter by type, fuel and price.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head><body>
+<header><div class="container nav">
+<a class="logo" href="index.html"><svg viewBox="0 0 40 40"><rect width="40" height="40" rx="10" fill="#e8590c"/><path d="M7 25l2-5q1-2 5-2l4-5h9l5 6q3 .5 3 3v3h-3M12 28h14" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="13" cy="28" r="3" fill="#fff"/><circle cx="29" cy="28" r="3" fill="#fff"/></svg>Prime<span>Motors</span></a>
+<button class="menu-btn" aria-label="Menu">&#9776;</button>
+<ul><li><a href="index.html">Home</a></li><li><a href="inventory.html" class="active">Inventory</a></li><li><a href="services.html">Services</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li><li><a class="btn sm" style="color:#fff" href="contact.html">Book Test Drive</a></li></ul>
+</div></header>
+<div class="page-hero"><div class="container"><h1>Our Inventory</h1><p>Search and filter our full collection of cars.</p></div></div>
+<section><div class="container"><div class="toolbar">
+<div><label for="q">Search</label><input id="q" placeholder="e.g. SUV, Sedan..."></div>
+<div><label for="ftype">Type</label><select id="ftype"><option value="">All</option><option>Sedan</option><option>SUV</option><option>Hatchback</option></select></div>
+<div><label for="ffuel">Fuel</label><select id="ffuel"><option value="">All</option><option>Petrol</option><option>Diesel</option><option>Hybrid</option><option>Electric</option></select></div>
+<div><label for="fprice">Max price</label><select id="fprice"><option value="">Any</option><option value="5000000">Rs. 50 lakh</option><option value="8000000">Rs. 80 lakh</option><option value="12000000">Rs. 1.2 crore</option><option value="20000000">Rs. 2 crore</option></select></div>
+<div><label for="fsort">Sort by</label><select id="fsort"><option value="">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="new">Newest first</option></select></div></div>
+<p id="count" style="margin-bottom:18px;color:var(--muted);font-weight:500"></p><div class="cars" id="inventory"></div></div></section>
+<footer><div class="container"><div class="foot">
+<div><a class="logo" href="index.html"><svg viewBox="0 0 40 40"><rect width="40" height="40" rx="10" fill="#e8590c"/><path d="M7 25l2-5q1-2 5-2l4-5h9l5 6q3 .5 3 3v3h-3M12 28h14" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="13" cy="28" r="3" fill="#fff"/><circle cx="29" cy="28" r="3" fill="#fff"/></svg>Prime<span>Motors</span></a><p style="margin-top:14px">Quality new and pre-owned cars with honest pricing and friendly service.</p></div>
+<div><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="inventory.html">Inventory</a></li><li><a href="services.html">Services</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+<div><h4>Services</h4><ul><li>Car Finance</li><li>Trade-In</li><li>Inspection</li><li>After-Sales Support</li></ul></div>
+<div><h4>Visit Us</h4><ul><li>Main Boulevard, Your City</li><li>+92 300 0000000</li><li>info@primemotors.example</li><li>Mon–Sat: 10am – 8pm</li></ul></div>
+</div><div class="copy">&copy; <span id="year"></span> Prime Motors. All rights reserved.</div></div></footer>
+<a class="wa" href="contact.html">Chat with us</a>
+<script src="js/script.js"></script>
+</body></html>
